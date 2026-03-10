@@ -172,19 +172,6 @@ This serves a local web page with:
 - Learning-rate and training-progress summaries
 - Historical charts derived from the metrics CSV
 
-## Public Release Notes
-
-This `stable_v25` copy was sanitized for publication:
-
-- Removed hardcoded Hugging Face access tokens from source defaults
-- Replaced local machine paths in example commands
-- Removed generated `__pycache__` artifacts
-
-Still worth reviewing before publishing to a public repository:
-
-- Whether large checkpoint files should remain in Git history
-- Whether training metrics or status files reveal anything you do not want to share
-- Whether you want a `requirements.txt`, `.gitignore`, or model card
 
 ## Notes
 
@@ -192,6 +179,4 @@ Still worth reviewing before publishing to a public repository:
 - `chat.py` is the most practical entry point for running the included checkpoint.
 - `commands.txt` contains examples, not guaranteed production-ready scripts.
 
-## License
 
-No license file is currently included in this folder. Add one before publishing if you want others to use, modify, or redistribute the project under explicit terms.
